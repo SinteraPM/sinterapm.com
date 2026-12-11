@@ -1,0 +1,35 @@
+# sinterapm.com
+# Arama motorları siteyi tarayabilir. Yapay zekâ eğitimi için içerik toplayan botların siteyi kullanmasına izin verilmez.
+# Search engines may crawl this site. Bots that collect content for AI training are not permitted.
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://sinterapm.com/sitemap.xml
